@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { View, Text, TouchableOpacity, Linking } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
+import { useLocalSearchParams } from 'expo-router';
 import { Button } from '@/components/ui/button';
 import { Badge, BRAND, Card, Field, H2, Muted, Row, Screen, statusTone } from '@/components/ui/kit';
 import { supabase } from '@/lib/supabase';
@@ -24,7 +25,9 @@ export default function SupportScreen() {
   const [open, setOpen] = useState<number | null>(0);
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
-  const [subject, setSubject] = useState('');
+  // Landing-page "Đăng ký" buttons pass the course name in, so the request arrives pre-filled.
+  const params = useLocalSearchParams<{ subject?: string }>();
+  const [subject, setSubject] = useState(typeof params.subject === 'string' ? params.subject : '');
   const [message, setMessage] = useState('');
   const [sending, setSending] = useState(false);
   const [mine, setMine] = useState<SupportTicket[]>([]);
