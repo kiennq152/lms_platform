@@ -132,6 +132,25 @@ const STAFF: { name: string; photo: ImageSourcePropType; points: string[] }[] = 
       'Chuyên tư vấn chiến lược và phát triển thị trường cho doanh nghiệp Việt Nam và Hàn Quốc',
     ],
   },
+  {
+    name: 'Cô Nguyễn Thị Nhã Uyên',
+    photo: require('@/assets/images/landing/instructor-nguyen-thi-nha-uyen.png'),
+    points: [
+      'Thạc sĩ ngành Quản trị AI, Đại học Yonsei',
+      'BA và phiên dịch viên chuyên nghiệp cho các dự án giáo dục và IT',
+      '3 năm kinh nghiệm đào tạo tiếng Hàn ngành IT',
+    ],
+  },
+  {
+    name: 'Thầy Phạm Hùng Thấm',
+    photo: require('@/assets/images/landing/instructor-pham-hung-tham.png'),
+    points: [
+      'BrSE tại Công ty Shinhan ES',
+      'Cựu du học sinh tiếng tại Hàn Quốc, đạt TOPIK 6 sau 1,5 năm',
+      'Ajou University, ngành Cyber Security; Global Business tại Hansung University',
+      'Top 3 chương trình đào tạo nhân lực IT do NIPA tổ chức tại Hàn Quốc',
+    ],
+  },
 ];
 
 /** "Các khoá học về CNTT tại VIAN Academy" table from the design. */
